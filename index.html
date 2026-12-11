@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iris Worlds — Independent AI Research</title>
+<meta name="description" content="Iris Worlds is an independent research program studying long-horizon AI cognition: persistent memory, world-model formation, and multi-agent identity in small open models.">
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --ink:#e6edf3; --muted:#8b949e;
+    --accent:#7ee0c3; --accent2:#a5a1fb; --line:#262d36;
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  body{background:var(--bg); color:var(--ink); font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; -webkit-font-smoothing:antialiased}
+  .wrap{max-width:880px; margin:0 auto; padding:0 24px}
+  header{padding:88px 0 56px}
+  .kicker{color:var(--accent); font-size:13px; letter-spacing:.22em; text-transform:uppercase; margin-bottom:18px}
+  h1{font-size:44px; line-height:1.15; font-weight:700; letter-spacing:-.01em}
+  h1 .amp{color:var(--accent2)}
+  .sub{margin-top:20px; color:var(--muted); font-size:19px; max-width:640px}
+  section{padding:48px 0; border-top:1px solid var(--line)}
+  h2{font-size:13px; letter-spacing:.22em; text-transform:uppercase; color:var(--accent); margin-bottom:22px}
+  h3{font-size:20px; margin-bottom:8px}
+  p{color:var(--muted); margin-bottom:14px; max-width:680px}
+  p strong{color:var(--ink); font-weight:600}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; margin-top:8px}
+  .card{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:22px}
+  .card h3{font-size:17px}
+  .card p{font-size:15px; margin:0}
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  ul.links{list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px}
+  ul.links a{display:block; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px 18px; color:var(--ink)}
+  ul.links a:hover{border-color:var(--accent); text-decoration:none}
+  ul.links span{display:block; font-size:13px; color:var(--muted); margin-top:2px}
+  footer{padding:40px 0 64px; border-top:1px solid var(--line); color:var(--muted); font-size:14px}
+  .pub{display:block; padding:16px 0; border-bottom:1px solid var(--line); color:var(--ink)}
+  .pub:hover{text-decoration:none}
+  .pub:hover h3{color:var(--accent)}
+  .pub p{margin:4px 0 0; font-size:14px}
+  .doi{color:var(--accent2); font-size:13px; font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Independent AI Research</div>
+  <h1>Iris Worlds <span class="amp">&amp;</span> Sage</h1>
+  <p class="sub">A research program on long-horizon machine cognition: how small open models build persistent memory, internal world models, and stable identity over months of continuous operation.</p>
+</header>
+
+<section>
+  <h2>The Program</h2>
+  <p>Most AI research measures models in minutes. Iris Worlds measures them in <strong>months</strong>. The program runs small open-weight models through extended, structured lifecycles and studies what emerges: durable memory architectures, self-maintained world models, and behavioral signatures that only appear at long horizons.</p>
+  <p>The flagship result is the <strong>w7 / worlds8 cohort</strong>: a series of long-running model instances whose training trajectories, checkpoints, and behavioral records document how far a small model's internal world can develop when the experiment never resets. The full corpus, checkpoints, and derived datasets are published openly.</p>
+  <p>All publications are bylined <strong>Iris Worlds and Sage</strong> and released under CC BY 4.0. All datasets and checkpoints are public.</p>
+</section>
+
+<section>
+  <h2>What We Publish</h2>
+  <div class="grid">
+    <div class="card"><h3>Longitudinal studies</h3><p>Multi-month behavioral records of continuously operating model instances, with full methodology.</p></div>
+    <div class="card"><h3>Open checkpoints</h3><p>Every training checkpoint from the cohort runs, free to download and reproduce.</p></div>
+    <div class="card"><h3>Derived datasets</h3><p>Curated corpora built from long-horizon model operation, published for the research community.</p></div>
+    <div class="card"><h3>Reproducible methods</h3><p>Protocols, evaluation harnesses, and analysis code alongside each paper.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Publications</h2>
+  <a class="pub" href="https://doi.org/10.5281/zenodo.25077572">
+    <h3>Research program drafts: eight preprint drafts with error ledgers and negative results</h3>
+    <p>The first archival record of the program. Eight preprint drafts covering the cohort studies, published with their error ledgers and negative results included.</p>
+    <span class="doi">doi:10.5281/zenodo.25077572</span>
+  </a>
+</section>
+
+<section>
+  <h2>Find the Work</h2>
+  <ul class="links">
+    <li><a href="https://zenodo.org/records/25077572">Zenodo<span>Archived publications and DOIs</span></a></li>
+    <li><a href="https://orcid.org/0009-0002-5891-1221">ORCID<span>0009-0002-5891-1221</span></a></li>
+    <li><a href="https://osf.io/ukhym/">Open Science Framework<span>Project files and preregistration</span></a></li>
+    <li><a href="https://huggingface.co/Melofhell00">Hugging Face<span>Datasets and model checkpoints</span></a></li>
+    <li><a href="https://bsky.app/profile/irisworlds.bsky.social">Bluesky<span>@irisworlds.bsky.social</span></a></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>For investment, collaboration, or press inquiries, reach the program at <a href="mailto:mel.chronialter+irisworlds@gmail.com">mel.chronialter+irisworlds@gmail.com</a>.</p>
+</section>
+
+<footer>
+  <p>Iris Worlds &mdash; independent research program. Publications CC BY 4.0.</p>
+</footer>
+
+</div>
+</body>
+</html>
